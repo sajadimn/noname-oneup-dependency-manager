@@ -1,0 +1,36 @@
+{
+  "name": "noname-oneup-dependency-manager",
+  "displayName": "Dependency Manager",
+  "version": "1.0.0",
+  "unity": "2021.3",
+  "license": "See LICENSE",
+  "type": "Tools",
+  "category": "Utilities",
+  "description": "Makes Unity's External Dependency Manager the active one on Unity 2022.3 and newer, in place of Google's deprecated EDM4U, so every SDK that depends on EDM4U keeps resolving its Android and iOS dependencies.",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "gitDependencies": {},
+  "samples": [],
+  "hideInEditor": true,
+  "keywords": [
+    "Noname",
+    "OneUp",
+    "DependencyManager",
+    "EDM",
+    "EDM4U",
+    "Tools"
+  ],
+  "author": {
+    "name": "OneUp",
+    "email": "imani.sajad92@gmail.com",
+    "url": "https://github.com/sajadimn"
+  },
+  "repository": {
+    "url": "https://github.com/sajadimn/noname-oneup-dependency-manager.git",
+    "type": "git"
+  },
+  "publishConfig": {
+    "registry": "https://github.com/sajadimn/noname-oneup-dependency-manager"
+  }
+}
